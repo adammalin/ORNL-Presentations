@@ -1,0 +1,16 @@
+{
+  "family": "Phosphor Regular",
+  "package": "@phosphor-icons/react",
+  "version": "2.1.10",
+  "method": "Official React components rendered with weight=regular; geometry unchanged.",
+  "source": "https://github.com/phosphor-icons/react",
+  "icons": [
+    "PresentationChart",
+    "FileText",
+    "Files",
+    "ListChecks",
+    "VideoCamera",
+    "Plug",
+    "CheckCircle"
+  ]
+}

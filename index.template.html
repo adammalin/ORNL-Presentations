@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Install ORNL – Presentations and get started creating, rebuilding and redesigning editable ORNL PowerPoint decks in Codex.">
+  <meta name="theme-color" content="#00662c">
+  <title>ORNL – Presentations | PowerPoint plugin</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/PresentationChart.svg">
+  <link rel="stylesheet" href="assets/ornl-design-tokens.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="identity" href="#top" aria-label="ORNL – Presentations home"><span class="identity-icon">{{icon:PresentationChart}}</span><span><strong>ORNL – Presentations</strong><small>PowerPoint plugin for Codex</small></span></a>
+    <nav aria-label="Main navigation"><a href="#getting-started">Get started</a><a href="#tasks">What to ask</a><a href="#tutorials">Tutorials</a><a href="#help">Help</a></nav>
+    <a class="button button-small" href="{{installUrl}}" target="_blank" rel="noopener noreferrer">Install plugin<span class="sr-only"> (opens a new tab)</span></a>
+  </div>
+</header>
+<main id="main">
+  <section class="hero section-width" id="top" aria-labelledby="hero-heading">
+    <div class="hero-copy">
+      <p class="eyebrow">Your sources. Your audience. Your message.</p>
+      <h1 id="hero-heading">Create and improve <em>editable ORNL presentations.</em></h1>
+      <p class="hero-description">Turn notes and source documents into new slides, rebuild an existing deck, or rethink its story and design. Keep approved content, scientific meaning and editable PowerPoint elements at the center of the work.</p>
+      <div class="hero-actions"><a class="button" href="{{installUrl}}" target="_blank" rel="noopener noreferrer">Install ORNL – Presentations<span class="sr-only"> (opens a new tab)</span></a><a class="text-link" href="#getting-started">Follow the quick start</a></div>
+      <p class="access-note">Sign in to the ORNL workspace where the plugin is shared.<br>Plugin availability depends on your account and workspace access.</p>
+    </div>
+    <div class="hero-visual" aria-label="Illustrative workflow from source material to an editable PowerPoint draft">
+      <div class="source-strip"><span>{{icon:Files}} Your notes, documents &amp; decks</span><span class="source-format">SOURCE MATERIAL</span></div>
+      <div class="deck-stage">
+        <div class="deck-outline" aria-hidden="true"></div>
+        <div class="sample-slide">
+          <div class="slide-topline"><span>ORNL – PRESENTATIONS</span><span>EDITABLE DRAFT</span></div>
+          <div class="slide-body"><p class="slide-kicker">From source to story</p><strong>A clear message.<br>A useful next step.</strong><div class="slide-rule"></div><div class="slide-columns"><span>Content</span><span>Structure</span><span>Design</span></div></div>
+          <div class="slide-footer"><span>Built around your audience</span>{{icon:PresentationChart}}</div>
+        </div>
+        <div class="edit-note">{{icon:CheckCircle}} Editable text &amp; slide elements</div>
+      </div>
+      <p class="visual-caption">Illustrative workflow · Review and refine the saved PowerPoint.</p>
+    </div>
+  </section>
+  <div class="capability-strip"><div class="section-width"><span>{{icon:FileText}} Create from documents</span><span>{{icon:Files}} Rebuild &amp; redesign decks</span><span>{{icon:ListChecks}} Make focused repairs</span></div></div>
+
+  <section class="section-width section-block" id="getting-started" aria-labelledby="start-heading">
+    <div class="section-heading"><div><p class="eyebrow">Getting started</p><h2 id="start-heading">Install once.<br>Start with a useful task.</h2></div><p>You bring the source material and the goal. The plugin provides a reusable presentation workflow inside Codex.</p></div>
+    <ol class="install-steps">
+      <li><span class="step-marker" aria-hidden="true">1</span><div><h3>Open the shared plugin</h3><p>Sign in with your ORNL workspace account, then open the installation link. If the listing is unavailable, confirm that you have selected the workspace where it is shared.</p><a class="text-link" href="{{installUrl}}" target="_blank" rel="noopener noreferrer">Open the plugin listing<span class="sr-only"> (opens a new tab)</span></a></div></li>
+      <li><span class="step-marker" aria-hidden="true">2</span><div><h3>Install or enable it</h3><p>Choose the listing’s install or add control. Already installed? Apply any available update before starting a new task.</p></div></li>
+      <li><span class="step-marker" aria-hidden="true">3</span><div><h3>Start a new Codex chat</h3><p>Switch to <strong>Codex mode</strong>. Type <kbd>@</kbd> and select <strong>ORNL – Presentations</strong>. The plugin needs to be available in that chat.</p></div></li>
+      <li><span class="step-marker" aria-hidden="true">4</span><div><h3>Attach your sources and describe the job</h3><p>Add the notes, source documents or deck. Tell it the audience, purpose, speaking time and anything that must stay unchanged. Use a starter prompt below.</p></div></li>
+    </ol>
+    <div class="prerequisite"><span>{{icon:Plug}}</span><p><strong>Before you begin:</strong> use files approved for your AI environment and make them available to Codex. You need the presentation tools and file access required by your chosen workflow. Installing this plugin does not install or license PowerPoint.</p></div>
+  </section>
+
+  <section class="task-section" id="tasks" aria-labelledby="tasks-heading"><div class="section-width section-block">
+    <div class="section-heading"><div><p class="eyebrow">What would you like to make?</p><h2 id="tasks-heading">Give it a job.<br>Keep the creative direction.</h2></div><p>Pick a starting point. These prompts are editable—add the details that make the task yours.</p></div>
+    <div class="task-tabs">{{taskTabs}}</div>
+    <div class="task-panels">{{taskPanels}}</div>
+    <p id="copy-status" class="copy-status" role="status" aria-live="polite"></p>
+    <noscript><p>All starter prompts are shown below. Select and copy the text for your task.</p></noscript>
+  </div></section>
+
+  <section class="section-width section-block" id="tutorials" aria-labelledby="tutorials-heading">
+    <div class="section-heading"><div><p class="eyebrow">Video tutorials</p><h2 id="tutorials-heading">See the workflow<br>in practice.</h2></div><p>Step-by-step videos are planned for the workflows below. The written guides are ready to use now.</p></div>
+    <div class="tutorial-grid">{{tutorialCards}}</div>
+  </section>
+
+  <section class="workflow-section" id="workflow" aria-labelledby="workflow-heading"><div class="section-width section-block">
+    <div class="section-heading"><div><p class="eyebrow">A useful habit</p><h2 id="workflow-heading">Create. Inspect.<br>Correct. Reuse.</h2></div><p>AI use is a learning process. Build judgment by trying useful work, inspecting the result and making deliberate improvements.</p></div>
+    <div class="review-layout"><div class="review-intro"><p>A deck is a draft until you have checked the saved file.</p><span>Your review is part of the workflow.</span></div><ul class="review-list"><li><strong>Check the source meaning.</strong> Verify facts, scientific claims, labels and important visual relationships.</li><li><strong>Open the actual PowerPoint.</strong> Check readability, editable text, figures, media and slide sequence.</li><li><strong>Ask for a specific correction.</strong> Identify what needs to change and what should be preserved.</li><li><strong>Save what worked.</strong> Keep a versioned deck, useful prompt and review notes for the next job.</li></ul></div>
+  </div></section>
+
+  <section class="section-width section-block help-section" id="help" aria-labelledby="help-heading"><div><p class="eyebrow">Help &amp; troubleshooting</p><h2 id="help-heading">A clear next step<br>when something gets stuck.</h2><p>For help with the plugin, contact <a href="mailto:{{email}}">Adam Malin</a>. Include the task, operating system, what happened and the plugin version if it is shown.</p></div><div class="faq-list">
+    <details><summary>I can’t see or install the plugin.</summary><p>Check the signed-in account and selected workspace. Access to this website does not itself grant plugin access. If the shared listing remains unavailable, contact Adam with the message you see.</p></details>
+    <details><summary>I installed it, but it isn’t available in my chat.</summary><p>Open a fresh chat in Codex mode, type <kbd>@</kbd> and look for ORNL – Presentations. Confirm the plugin is installed or enabled in the workspace you are using.</p></details>
+    <details><summary>The first draft needs changes.</summary><p>Describe the issue using slide numbers and concrete changes. Name the approved content and design decisions to preserve. Review the newly saved version before delivery.</p></details>
+    <details><summary>What should I check before using the deck?</summary><p>Check the actual saved PowerPoint against its sources, including scientific meaning, readability, editability and media. Content, scientific, accessibility and institutional approvals remain with the appropriate reviewers.</p></details>
+  </div></section>
+  <section class="closing"><div class="section-width"><div><p class="eyebrow">Start with your next presentation</p><h2>Bring the sources.<br>Tell it what you need.</h2></div><a class="button button-light" href="{{installUrl}}" target="_blank" rel="noopener noreferrer">Install ORNL – Presentations<span class="sr-only"> (opens a new tab)</span></a></div></section>
+</main>
+<footer class="site-footer section-width"><span>ORNL – Presentations · Maintained by Adam Malin</span><a href="#top">Back to top</a><span>Guide updated {{updated}}</span></footer>
+</body>
+</html>

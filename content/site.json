@@ -4,16 +4,175 @@
   "contactEmail": "malinab@ornl.gov",
   "updated": "November 30, 2026",
   "tutorials": [
-    {"id":"install","title":"Install and get started","description":"Find the shared plugin, open a Codex chat and begin your first deck.","guide":"#getting-started","videoSrc":null,"poster":null,"captions":null,"transcriptUrl":null},
-    {"id":"everyday","title":"Use the plugin with confidence","description":"Give useful context, review a draft and make targeted revisions.","guide":"#workflow","videoSrc":null,"poster":null,"captions":null,"transcriptUrl":null},
-    {"id":"create","title":"Create from source documents","description":"Turn your notes, approved copy and figures into an editable presentation.","guide":"#tasks","task":"create","videoSrc":null,"poster":null,"captions":null,"transcriptUrl":null},
-    {"id":"rebuild","title":"Rebuild an existing deck","description":"Carry the content and important visual relationships into an ORNL deck.","guide":"#tasks","task":"rebuild","videoSrc":null,"poster":null,"captions":null,"transcriptUrl":null},
-    {"id":"redesign","title":"Redesign for your audience","description":"Improve the story, hierarchy and slide layouts while preserving meaning.","guide":"#tasks","task":"redesign","videoSrc":null,"poster":null,"captions":null,"transcriptUrl":null}
+    {
+      "id": "install",
+      "title": "Install and get started",
+      "description": "Find the shared plugin, open a Codex chat and begin your first deck.",
+      "guide": "#getting-started",
+      "videoSrc": null,
+      "poster": null,
+      "captions": null,
+      "transcriptUrl": null
+    },
+    {
+      "id": "everyday",
+      "title": "Use the plugin with confidence",
+      "description": "Give useful context, review a draft and make targeted revisions.",
+      "guide": "#workflow",
+      "videoSrc": null,
+      "poster": null,
+      "captions": null,
+      "transcriptUrl": null
+    },
+    {
+      "id": "create",
+      "title": "Create from source documents",
+      "description": "Turn your notes, approved copy and figures into an editable presentation.",
+      "guide": "#tasks",
+      "task": "create",
+      "videoSrc": null,
+      "poster": null,
+      "captions": null,
+      "transcriptUrl": null
+    },
+    {
+      "id": "rebuild",
+      "title": "Rebuild an existing deck",
+      "description": "Carry the content and important visual relationships into an ORNL deck.",
+      "guide": "#tasks",
+      "task": "rebuild",
+      "videoSrc": null,
+      "poster": null,
+      "captions": null,
+      "transcriptUrl": null
+    },
+    {
+      "id": "redesign",
+      "title": "Redesign for your audience",
+      "description": "Improve the story, hierarchy and slide layouts while preserving meaning.",
+      "guide": "#tasks",
+      "task": "redesign",
+      "videoSrc": null,
+      "poster": null,
+      "captions": null,
+      "transcriptUrl": null
+    }
   ],
   "tasks": [
-    {"id":"create","label":"Create from sources","heading":"Start with the material you already have.","description":"Attach notes, approved copy, source documents and figures. Describe your audience, purpose and speaking time.","bring":"Notes or source documents, approved figures, audience and purpose.","review":"Source accuracy, story, ORNL styling and usable editable slides.","prompt":"Use ORNL - Presentations to create an editable ORNL PowerPoint draft from the attached sources.\n\nThe audience is [audience], the purpose is [purpose], and the speaking time is [minutes]. Preserve approved content and scientific meaning. Use the ORNL template and its custom colors. Flag missing facts, save a new versioned draft, and review the saved slides for content, layout and editability."},
-    {"id":"rebuild","label":"Rebuild a deck","heading":"Bring an existing deck into the ORNL template.","description":"Attach the exact PowerPoint you want to rebuild. Identify the structure, diagrams, media and content that must carry through.","bring":"The source PowerPoint and any content or layout constraints.","review":"Each source/final pair, visual relationships, labels, media and editable text.","prompt":"Use ORNL - Presentations to rebuild the attached presentation in the ORNL template.\n\nWork from this supplied PowerPoint. Preserve approved content, scientific meaning, important visual hierarchy, diagrams, labels, media and editable text. Compare every source slide with the final slide, save a new versioned PowerPoint draft, and identify anything you could not verify."},
-    {"id":"redesign","label":"Redesign a deck","heading":"Make the message clearer for your audience.","description":"Ask for a substantial rethink of the story and layouts. Identify approved content and design decisions that must be preserved.","bring":"Your deck, intended audience, purpose and must-preserve content.","review":"Narrative, source meaning, readability and the complete slide sequence.","prompt":"Use ORNL - Presentations to substantially redesign the attached presentation for [audience] and [purpose].\n\nPreserve approved content, scientific meaning, useful visual hierarchy and editable text. Use the ORNL template and preserve its custom colors. Compare every source slide with the final slide, flag proposed substantive content changes, and save a new versioned PowerPoint draft with review notes."},
-    {"id":"repair","label":"Make a focused repair","heading":"Name the change and keep the rest.","description":"For a small correction, identify the slides and the exact typography, wrapping, spacing or alignment change you need.","bring":"The latest saved deck, slide numbers and the specific requested change.","review":"The requested change in the saved file, with surrounding content preserved.","prompt":"Use ORNL - Presentations to make this focused change in the attached PowerPoint: [change] on slides [numbers].\n\nPreserve all unrelated content, layouts, media and formatting. Keep text editable, save a new version, and verify the change in the saved file."}
-  ]
+    {
+      "id": "create",
+      "label": "Create from sources",
+      "heading": "Start with the material you already have.",
+      "description": "Attach notes, approved copy, source documents and figures. Describe your audience, purpose and speaking time.",
+      "bring": "Notes or source documents, approved figures, audience and purpose.",
+      "review": "Source accuracy, story, ORNL styling and usable editable slides.",
+      "prompt": "Use ORNL - Presentations to create an editable ORNL PowerPoint draft from the attached sources.\n\nThe audience is [audience], the purpose is [purpose], and the speaking time is [minutes]. Preserve approved content and scientific meaning. Use the ORNL template and its custom colors. Flag missing facts, save a new versioned draft, and review the saved slides for content, layout and editability."
+    },
+    {
+      "id": "rebuild",
+      "label": "Rebuild a deck",
+      "heading": "Bring an existing deck into the ORNL template.",
+      "description": "Attach the exact PowerPoint you want to rebuild. Identify the structure, diagrams, media and content that must carry through.",
+      "bring": "The source PowerPoint and any content or layout constraints.",
+      "review": "Each source/final pair, visual relationships, labels, media and editable text.",
+      "prompt": "Use ORNL - Presentations to rebuild the attached presentation in the ORNL template.\n\nWork from this supplied PowerPoint. Preserve approved content, scientific meaning, important visual hierarchy, diagrams, labels, media and editable text. Compare every source slide with the final slide, save a new versioned PowerPoint draft, and identify anything you could not verify."
+    },
+    {
+      "id": "redesign",
+      "label": "Redesign a deck",
+      "heading": "Make the message clearer for your audience.",
+      "description": "Ask for a substantial rethink of the story and layouts. Identify approved content and design decisions that must be preserved.",
+      "bring": "Your deck, intended audience, purpose and must-preserve content.",
+      "review": "Narrative, source meaning, readability and the complete slide sequence.",
+      "prompt": "Use ORNL - Presentations to substantially redesign the attached presentation for [audience] and [purpose].\n\nPreserve approved content, scientific meaning, useful visual hierarchy and editable text. Use the ORNL template and preserve its custom colors. Compare every source slide with the final slide, flag proposed substantive content changes, and save a new versioned PowerPoint draft with review notes."
+    },
+    {
+      "id": "repair",
+      "label": "Make a focused repair",
+      "heading": "Name the change and keep the rest.",
+      "description": "For a small correction, identify the slides and the exact typography, wrapping, spacing or alignment change you need.",
+      "bring": "The latest saved deck, slide numbers and the specific requested change.",
+      "review": "The requested change in the saved file, with surrounding content preserved.",
+      "prompt": "Use ORNL - Presentations to make this focused change in the attached PowerPoint: [change] on slides [numbers].\n\nPreserve all unrelated content, layouts, media and formatting. Keep text editable, save a new version, and verify the change in the saved file."
+    }
+  ],
+  "benchmark": {
+    "title": "PowerPoint test results",
+    "description": "One matched redesign of a six-slide synthetic FAKE DEMO deck. Both sessions received the same short prompt and raw deck. Authors were isolated and both primary turns were configured for GPT-6.2 Sol / High. A separate reviewer opened and assessed the saved decks in PowerPoint.",
+    "candidate": "With ORNL Presentations",
+    "control": "Without the plugin",
+    "rows": [
+      [
+        "ORNL brand adherence",
+        "10 / 10",
+        "0 / 10"
+      ],
+      [
+        "Visual communication",
+        "8 / 10",
+        "9 / 10"
+      ],
+      [
+        "Official title-slide layout",
+        "10 / 10",
+        "0 / 10"
+      ],
+      [
+        "Explicit black body-slide titles",
+        "5 of 5",
+        "0 of 5"
+      ],
+      [
+        "Content fidelity",
+        "10 / 10",
+        "9 / 10"
+      ],
+      [
+        "Content fit",
+        "9 / 10",
+        "9 / 10"
+      ],
+      [
+        "Native editability",
+        "9 / 10",
+        "9 / 10"
+      ],
+      [
+        "Completeness",
+        "10 / 10",
+        "9 / 10"
+      ],
+      [
+        "Author prompts",
+        "1",
+        "1"
+      ],
+      [
+        "Author elapsed time",
+        "5m 28s",
+        "3m 07s"
+      ],
+      [
+        "Author meter",
+        "18.10 credits · est. $0.72",
+        "6.79 credits · est. $0.27"
+      ]
+    ],
+    "resultsNote": "A retrospective brand audit checked the cover, marks and footer, native layouts and palette, typography, and visible use of brand colors. Visual communication was assessed in the independent review. This one synthetic comparison measures performance on the recorded task.",
+    "costNote": "The shared review used 34.01 credits (est. $1.36). Total authoring and review usage was 58.90 credits (est. $2.36). The candidate meter includes 1.06 credits attributed to an additional model.",
+    "examples": [
+      {
+        "label": "With ORNL Presentations",
+        "detail": "Local 0.6.20-beta.1 test candidate",
+        "image": "assets/benchmarks/redesign-with-plugin.jpg",
+        "alt": "Six PowerPoint slides from the synthetic redesign with the plugin, showing the campus-photo cover and black content titles."
+      },
+      {
+        "label": "Without the plugin",
+        "detail": "Matched raw-deck control",
+        "image": "assets/benchmarks/redesign-without-plugin.jpg",
+        "alt": "Six PowerPoint slides from the synthetic redesign without the plugin, showing a custom dark-green cover and dark-green content titles."
+      }
+    ]
+  }
 }

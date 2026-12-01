@@ -10,3 +10,20 @@
 .copy-button,.task-tab,.header-inner nav a,.tutorial-copy a{font-size:.9rem}
 .tutorial-placeholder span{font-size:.875rem;letter-spacing:.04em}
 @media(max-width:560px){.tutorial-card{grid-template-columns:105px 1fr}.tutorial-placeholder span{font-size:.75rem;letter-spacing:.01em}.task-tab{font-size:.875rem}.tutorial-copy p{font-size:1rem}.copy-button{font-size:.875rem}}
+
+.benchmark-section{background:color-mix(in srgb,var(--ornl-graphite) 12%,var(--ornl-polar))}
+.benchmark-table-wrap{overflow-x:auto}
+.benchmark-table{width:100%;border-collapse:collapse;background:var(--ornl-polar);font-size:.95rem;text-align:left}
+.benchmark-table th,.benchmark-table td{padding:.85rem 1rem;border-bottom:1px solid var(--ornl-graphite)}
+.benchmark-table thead{background:var(--ornl-hale-navy);color:var(--ornl-polar)}
+.benchmark-table tbody th{font-weight:650;color:var(--ornl-hale-navy)}
+.benchmark-notes{display:grid;gap:.5rem;margin:1.15rem 0 2.25rem;max-width:76ch;font-size:.9rem}
+.benchmark-examples{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.4rem;margin-top:1rem}
+.benchmark-example{margin:0;border:1px solid var(--ornl-graphite);background:var(--ornl-polar)}
+.benchmark-example img{display:block;width:100%;height:auto}
+.benchmark-example figcaption{padding:1rem;border-top:1px solid var(--ornl-graphite);font-size:.875rem}
+@media(max-width:680px){
+  .header-inner nav{justify-content:flex-start;flex-wrap:wrap;gap:.35rem .9rem}
+  .benchmark-examples{grid-template-columns:1fr}
+  .benchmark-table th,.benchmark-table td{padding:.6rem;font-size:.8rem}
+}

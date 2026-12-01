@@ -16,6 +16,21 @@ for(const t of data.tutorials){
  tutorials.push(`<article class="tutorial-card" id="tutorial-${t.id}">${media}<div class="tutorial-copy"><h3>${esc(t.title)}</h3><p>${esc(t.description)}</p><a href="${esc(t.task?`#task-${t.task}`:t.guide)}"${t.task?` data-select-task="${esc(t.task)}"`:''}>Read the ${t.videoSrc?'written':'written'} guide</a>${t.transcriptUrl?`<a href="${esc(t.transcriptUrl)}">Read the transcript</a>`:''}</div></article>`);
 }
 html=html.replace('{{tutorialCards}}',tutorials.join(''));
+const benchmark=data.benchmark;
+const examples=benchmark.examples.map(example=>`
+  <figure class="benchmark-example">
+    <a href="${esc(example.image)}"><img src="${esc(example.image)}" alt="${esc(example.alt)}" loading="lazy"></a>
+    <figcaption><strong>${esc(example.label)}</strong><br>${esc(example.detail)} · <a href="${esc(example.image)}">View full-size slides</a></figcaption>
+  </figure>`).join('');
+html=html.replace('{{benchmark}}',`
+  <div class="section-heading"><h2 id="benchmark-heading">${esc(benchmark.title)}</h2><p>${esc(benchmark.description)}</p></div>
+  <div class="benchmark-table-wrap"><table class="benchmark-table">
+    <thead><tr><th scope="col">Measure</th><th scope="col">${esc(benchmark.candidate)}</th><th scope="col">${esc(benchmark.control)}</th></tr></thead>
+    <tbody>${benchmark.rows.map(([label,candidate,control])=>`<tr><th scope="row">${esc(label)}</th><td>${esc(candidate)}</td><td>${esc(control)}</td></tr>`).join('')}</tbody>
+  </table></div>
+  <div class="benchmark-notes"><p>${esc(benchmark.resultsNote)}</p><p>${esc(benchmark.costNote)}</p></div>
+  <h3>Example outputs in PowerPoint</h3>
+  <div class="benchmark-examples">${examples}</div>`);
 if(/\{\{/.test(html))throw Error('Unresolved template token');
 await rm('dist',{recursive:true,force:true});await mkdir('dist',{recursive:true});
 await writeFile('dist/index.html',html);await cp('assets','dist/assets',{recursive:true});await cp('site.js','dist/site.js');await cp('styles.css','dist/styles.css');await writeFile('dist/.nojekyll','');

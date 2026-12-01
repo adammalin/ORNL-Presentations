@@ -17,7 +17,7 @@
   <div class="header-inner">
     <a class="identity" href="#top" aria-label="ORNL – Presentations home"><span class="identity-icon"><svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="currentColor" viewBox="0 0 256 256" aria-hidden="true"><path d="M216,40H136V24a8,8,0,0,0-16,0V40H40A16,16,0,0,0,24,56V176a16,16,0,0,0,16,16H79.36L57.75,219a8,8,0,0,0,12.5,10l29.59-37h56.32l29.59,37a8,8,0,1,0,12.5-10l-21.61-27H216a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40Zm0,136H40V56H216V176ZM104,120v24a8,8,0,0,1-16,0V120a8,8,0,0,1,16,0Zm32-16v40a8,8,0,0,1-16,0V104a8,8,0,0,1,16,0Zm32-16v56a8,8,0,0,1-16,0V88a8,8,0,0,1,16,0Z"></path></svg>
 </span><span><strong>ORNL – Presentations</strong><small>PowerPoint plugin for Codex</small></span></a>
-    <nav aria-label="Main navigation"><a href="#getting-started">Get started</a><a href="#tasks">What to ask</a><a href="#tutorials">Tutorials</a><a href="#help">Help</a></nav>
+    <nav aria-label="Main navigation"><a href="#getting-started">Get started</a><a href="#tasks">What to ask</a><a href="#tutorials">Tutorials</a><a href="#test-results">Test results</a><a href="#help">Help</a></nav>
     <a class="button button-small" href="https://chatgpt.com/plugins/Plugin_0f2f62ae9f888191b96d515afe1c6101?open_in_app" target="_blank" rel="noopener noreferrer">Install plugin<span class="sr-only"> (opens a new tab)</span></a>
   </div>
 </header>
@@ -88,6 +88,27 @@ Preserve all unrelated content, layouts, media and formatting. Keep text editabl
 <span>Video planned</span></div><div class="tutorial-copy"><h3>Create from source documents</h3><p>Turn your notes, approved copy and figures into an editable presentation.</p><a href="#task-create" data-select-task="create">Read the written guide</a></div></article><article class="tutorial-card" id="tutorial-rebuild"><div class="tutorial-placeholder"><svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="currentColor" viewBox="0 0 256 256" aria-hidden="true"><path d="M251.77,73a8,8,0,0,0-8.21.39L208,97.05V72a16,16,0,0,0-16-16H32A16,16,0,0,0,16,72V184a16,16,0,0,0,16,16H192a16,16,0,0,0,16-16V159l35.56,23.71A8,8,0,0,0,248,184a8,8,0,0,0,8-8V80A8,8,0,0,0,251.77,73ZM192,184H32V72H192V184Zm48-22.95-32-21.33V116.28L240,95Z"></path></svg>
 <span>Video planned</span></div><div class="tutorial-copy"><h3>Rebuild an existing deck</h3><p>Carry the content and important visual relationships into an ORNL deck.</p><a href="#task-rebuild" data-select-task="rebuild">Read the written guide</a></div></article><article class="tutorial-card" id="tutorial-redesign"><div class="tutorial-placeholder"><svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="currentColor" viewBox="0 0 256 256" aria-hidden="true"><path d="M251.77,73a8,8,0,0,0-8.21.39L208,97.05V72a16,16,0,0,0-16-16H32A16,16,0,0,0,16,72V184a16,16,0,0,0,16,16H192a16,16,0,0,0,16-16V159l35.56,23.71A8,8,0,0,0,248,184a8,8,0,0,0,8-8V80A8,8,0,0,0,251.77,73ZM192,184H32V72H192V184Zm48-22.95-32-21.33V116.28L240,95Z"></path></svg>
 <span>Video planned</span></div><div class="tutorial-copy"><h3>Redesign for your audience</h3><p>Improve the story, hierarchy and slide layouts while preserving meaning.</p><a href="#task-redesign" data-select-task="redesign">Read the written guide</a></div></article></div>
+  </section>
+
+
+  <section class="benchmark-section" id="test-results" aria-labelledby="benchmark-heading">
+    <div class="section-width section-block">
+  <div class="section-heading"><h2 id="benchmark-heading">PowerPoint test results</h2><p>One matched redesign of a six-slide synthetic FAKE DEMO deck. Both sessions received the same short prompt and raw deck. Authors were isolated and both primary turns were configured for GPT-6.2 Sol / High. A separate reviewer opened and assessed the saved decks in PowerPoint.</p></div>
+  <div class="benchmark-table-wrap"><table class="benchmark-table">
+    <thead><tr><th scope="col">Measure</th><th scope="col">With ORNL Presentations</th><th scope="col">Without the plugin</th></tr></thead>
+    <tbody><tr><th scope="row">ORNL brand adherence</th><td>10 / 10</td><td>0 / 10</td></tr><tr><th scope="row">Visual communication</th><td>8 / 10</td><td>9 / 10</td></tr><tr><th scope="row">Official title-slide layout</th><td>10 / 10</td><td>0 / 10</td></tr><tr><th scope="row">Explicit black body-slide titles</th><td>5 of 5</td><td>0 of 5</td></tr><tr><th scope="row">Content fidelity</th><td>10 / 10</td><td>9 / 10</td></tr><tr><th scope="row">Content fit</th><td>9 / 10</td><td>9 / 10</td></tr><tr><th scope="row">Native editability</th><td>9 / 10</td><td>9 / 10</td></tr><tr><th scope="row">Completeness</th><td>10 / 10</td><td>9 / 10</td></tr><tr><th scope="row">Author prompts</th><td>1</td><td>1</td></tr><tr><th scope="row">Author elapsed time</th><td>5m 28s</td><td>3m 07s</td></tr><tr><th scope="row">Author meter</th><td>18.10 credits · est. $0.72</td><td>6.79 credits · est. $0.27</td></tr></tbody>
+  </table></div>
+  <div class="benchmark-notes"><p>A retrospective brand audit checked the cover, marks and footer, native layouts and palette, typography, and visible use of brand colors. Visual communication was assessed in the independent review. This one synthetic comparison measures performance on the recorded task.</p><p>The shared review used 34.01 credits (est. $1.36). Total authoring and review usage was 58.90 credits (est. $2.36). The candidate meter includes 1.06 credits attributed to an additional model.</p></div>
+  <h3>Example outputs in PowerPoint</h3>
+  <div class="benchmark-examples">
+  <figure class="benchmark-example">
+    <a href="assets/benchmarks/redesign-with-plugin.jpg"><img src="assets/benchmarks/redesign-with-plugin.jpg" alt="Six PowerPoint slides from the synthetic redesign with the plugin, showing the campus-photo cover and black content titles." loading="lazy"></a>
+    <figcaption><strong>With ORNL Presentations</strong><br>Local 0.6.20-beta.1 test candidate · <a href="assets/benchmarks/redesign-with-plugin.jpg">View full-size slides</a></figcaption>
+  </figure>
+  <figure class="benchmark-example">
+    <a href="assets/benchmarks/redesign-without-plugin.jpg"><img src="assets/benchmarks/redesign-without-plugin.jpg" alt="Six PowerPoint slides from the synthetic redesign without the plugin, showing a custom dark-green cover and dark-green content titles." loading="lazy"></a>
+    <figcaption><strong>Without the plugin</strong><br>Matched raw-deck control · <a href="assets/benchmarks/redesign-without-plugin.jpg">View full-size slides</a></figcaption>
+  </figure></div></div>
   </section>
 
   <section class="workflow-section" id="workflow" aria-labelledby="workflow-heading"><div class="section-width section-block">

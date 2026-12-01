@@ -12,3 +12,11 @@ assert.equal((html.match(/Video planned/g)||[]).length,data.tutorials.filter(t=>
 assert(!html.includes('0.6.18'),'Stale source version copied');
 const css=await readFile('dist/styles.css','utf8');assert(!/border-radius\s*:\s*(?!0(?:px)?\b)/.test(css),'Rounded brand container');
 console.log('Verified install link, standalone scope, anchors/assets, four task guides, five truthful tutorial slots and brand geometry.');
+
+assert(html.includes('href="#test-results"'),'Results navigation missing');
+for(const example of data.benchmark.examples){
+ assert(html.includes(`href="${example.image}"`)&&html.includes(`src="${example.image}"`),'Missing linked example output');
+ const jpg=await readFile('dist/'+example.image);
+ assert.equal(jpg.readUInt16BE(0),0xffd8,'Example output is not a JPEG');
+}
+assert.equal(data.benchmark.examples.length,2,'Expected both matched outputs');
